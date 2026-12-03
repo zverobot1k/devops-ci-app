@@ -1,3 +1,5 @@
+"""HTTP routes and application factory."""
+
 from flask import Flask, jsonify
 
 
@@ -7,7 +9,7 @@ def create_app():
 
     @application.get("/health")
     def health():
-        """Возвращает результат простой проверки жизнеспособности."""   
+        """Возвращает результат простой проверки жизнеспособности."""
         return jsonify(status="ok")
 
     @application.get("/")
@@ -18,7 +20,7 @@ def create_app():
             version="1.0.0",
             status="running",
         )
-    
+
     return application
 
 
