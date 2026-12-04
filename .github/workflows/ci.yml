@@ -58,7 +58,6 @@ jobs:
   image:
     needs: test
     runs-on: ubuntu-latest
-    # Incident 1: GHCR publishing permissions are intentionally insufficient.
     permissions:
       contents: read
       packages: write
